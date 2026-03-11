@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.red { color: red; }
+.blue { color: blue; }
+.green { color: green; }
+</style>
+
+</head>
+
+<body>
+
+<div id="MyId" class="items">
+  <p class="parag">This is the first paragraph.</p>
+  <p class="parag">This is the second paragraph.</p>
+  <p class="parag">This is the third paragraph.</p>
+</div>
+
+<button onclick="changeColor('red')">Red</button>
+<button onclick="changeColor('blue')">Blue</button>
+<button onclick="changeColor('green')">Green</button>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.light-theme { background-color: white; color: black; }
+.dark-theme { background-color: black; color: white; }
+</style>
+</head>
+
+<body class="light-theme">
+    <p>This is a sample paragraph.</p>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.hidden {
+    display: none; 
+}
+#myDiv {
+    padding: 20px;
+    background-color: rgb(36, 144, 181);
+    margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+<button onclick="toggleDiv()">הצג/הסתר</button>
+
+<div id="myDiv">
+    <p>Lorem ipsum dolor sit amet consectetur.</p>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<style>
+.tab-btn { 
+    padding: 10px 20px; 
+    border: 1px solid #ccc; 
+    cursor: pointer; 
+    margin: 2px; 
+    text-transform: uppercase;
+}
+
+
+.active { 
+    background-color: #3498db; 
+    color: white; 
+    font-weight: bold; 
+}
+
+#display { 
+    margin-top: 20px; 
+    padding: 20px; 
+    border: 1px solid #3498db; 
+    min-height: 50px; 
+    text-transform: uppercase;
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-transform: uppercase;">choose a tab</h2>
+
+<button class="tab-btn active" onclick="showTab(0)">first tab</button>
+<button class="tab-btn" onclick="showTab(1)">second tab</button>
+<button class="tab-btn" onclick="showTab(2)">third tab</button>
+
+<div id="display">fIRST TAB</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<style>
+ul { list-style: none; padding: 0; }
+li {
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+.selected {
+    background-color: red;
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<h2>choose an object</h2>
+<ul id="objectList">
+    <li><p>Lorem ipsum dolor sit amet.</p></li>
+    <li><p>Lorem ipsum dolor sit amet consectetur.</p></li>
+    <li><p>Lorem ipsum dolor sit.</p></li>
+    <li><p>Lorem, ipsum dolor.</p></li>
+</ul>
+
+<script src="main.js"></script>
+
+</body>
+</html>
